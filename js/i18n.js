@@ -60,24 +60,31 @@ const translations = {
 
   // Experience
   'exp.title':       { pt: 'Experiência Profissional', en: 'Professional Experience' },
-  'exp.0.date':    { pt: 'mar. de 2026 - jul. de 2026 (5 meses)', en: 'Mar 2026 - Jul 2026 (5 months)' },
-  'exp.0.title':   { pt: 'Estágio em desenvolvimento de ferramentas, pentest e deteção de ameaças', en: 'Internship in Tool Development, Pentesting & Threat Detection' },
-  'exp.0.company': { pt: 'FIN-PRISMA, Papiro, Lda. (Grupo EAD)', en: 'FIN-PRISMA, Papiro, Lda. (EAD Group)' },
+  'exp.0.date':    { pt: 'Dez. 2026 - Presente', en: 'Dec. 2026 - Present' },
+  'exp.0.title':   { pt: 'Criador Voluntário de Desafios CTF', en: 'Volunteer CTF Challenge Developer' },
+  'exp.0.company': { pt: 'F1NDX', en: 'F1NDX' },
   'exp.0.desc': {
+    pt: 'Voluntário na equipa de desenvolvimento de desafios da F1NDX, uma plataforma de formação em OSINT e cibersegurança. Crio desafios práticos que ajudam os alunos a treinar competências de investigação em contextos reais.',
+    en: 'Volunteer on the challenge development team at F1NDX, an OSINT and cybersecurity education platform. Designing hands-on challenges that help learners practise real-world investigation skills.'
+  },
+  'exp.1.date':    { pt: 'mar. de 2026 - jul. de 2026 (5 meses)', en: 'Mar 2026 - Jul 2026 (5 months)' },
+  'exp.1.title':   { pt: 'Estágio em desenvolvimento de ferramentas, pentest e deteção de ameaças', en: 'Internship in Tool Development, Pentesting & Threat Detection' },
+  'exp.1.company': { pt: 'FIN-PRISMA, Papiro, Lda. (Grupo EAD)', en: 'FIN-PRISMA, Papiro, Lda. (EAD Group)' },
+  'exp.1.desc': {
     pt: 'Estágio curricular em segurança ofensiva e deteção de ameaças, realizado no âmbito do CTeSP de Cibersegurança do ISTEC Porto. Realização de auditorias de segurança em ambientes reais de produção e desenvolvimento, seguindo as metodologias OWASP WSTG e PTES, com identificação e documentação de múltiplas vulnerabilidades classificadas por severidade CVSS e mapeadas para o OWASP Top 10. Desenvolvimento de duas ferramentas independentes: o Ph0enix, um framework modular de pentest automatizado com mais de 30 módulos de teste, e o NexusGuard Scanner, uma ferramenta de deteção de pacotes NPM e NuGet potencialmente comprometidos. Conceção e implementação de um ecossistema de honeypots (SSH, Telnet, serviços web e bases de dados falsos e um NAS simulado) com um pipeline de recolha, processamento e indexação de logs, dashboards visuais e alertas em tempo real por email. Todas as atividades foram realizadas com autorização e seguindo princípios de responsible disclosure.',
     en: 'Curricular internship in offensive security and threat detection, carried out as part of the CTeSP in Cybersecurity at ISTEC Porto. Conducted security audits on real production and development environments following OWASP WSTG and PTES methodologies, identifying and documenting multiple vulnerabilities classified by CVSS severity and mapped to the OWASP Top 10. Developed two independent tools: Ph0enix, a modular automated pentesting framework with over 30 test modules, and NexusGuard Scanner, a tool for detecting potentially compromised NPM and NuGet packages. Designed and implemented a honeypot ecosystem (fake SSH, Telnet, web services and databases, and a simulated NAS) with a log collection, processing and indexing pipeline, visual dashboards and real-time email alerts. All activities were performed with authorization and following responsible disclosure principles.'
 },
-  'exp.1.date':      { pt: 'abr. de 2024 - jul. de 2024 (4 meses)', en: 'Apr 2024 - Jul 2024 (4 months)' },
-  'exp.1.title':     { pt: 'Estágio em desenvolvimento de software e base de dados', en: 'Software Development & Database Internship' },
-  'exp.1.company': { pt: 'Mindforge Tech Solutions, Lda', en: 'Mindforge Tech Solutions, Lda' },
-  'exp.1.desc': {
+  'exp.2.date':      { pt: 'abr. de 2024 - jul. de 2024 (4 meses)', en: 'Apr 2024 - Jul 2024 (4 months)' },
+  'exp.2.title':     { pt: 'Estágio em desenvolvimento de software e base de dados', en: 'Software Development & Database Internship' },
+  'exp.2.company': { pt: 'Mindforge Tech Solutions, Lda', en: 'Mindforge Tech Solutions, Lda' },
+  'exp.2.desc': {
     pt: 'Desenvolvimento de uma plataforma web para gestão hospitalar, focando na criação e estruturação de bases de dados para armazenamento de informação clínica. Esta experiência proporcionou uma compreensão valiosa sobre a sensibilidade dos dados de saúde e a importância da sua proteção, despertando o interesse pelas questões de privacidade e segurança de dados. O contacto com sistemas que lidam com informação crítica reforçou a necessidade de implementar medidas de proteção adequadas, conhecimento fundamental para a área de cibersegurança. Estágio realizado no âmbito da formação na Escola Profissional de Valongo.',
     en: 'Development of a web platform for hospital management, focusing on creating and structuring databases for clinical information storage. This experience provided valuable understanding of health data sensitivity and the importance of its protection, sparking interest in data privacy and security. Working with systems handling critical information reinforced the need to implement adequate protection measures — fundamental knowledge for the cybersecurity field. Internship completed as part of training at Escola Profissional de Valongo.'
   },
-  'exp.2.date':      { pt: 'jul. de 2023 (1 mês)', en: 'Jul 2023 (1 month)' },
-  'exp.2.title':     { pt: 'Estágio em desenvolvimento de software', en: 'Software Development Internship' },
-  'exp.2.company': { pt: 'Mobnor', en: 'Mobnor' },
-  'exp.2.desc': {
+  'exp.3.date':      { pt: 'jul. de 2023 (1 mês)', en: 'Jul 2023 (1 month)' },
+  'exp.3.title':     { pt: 'Estágio em desenvolvimento de software', en: 'Software Development Internship' },
+  'exp.3.company': { pt: 'Mobnor', en: 'Mobnor' },
+  'exp.3.desc': {
     pt: 'Primeiro contacto com o ambiente profissional de desenvolvimento web, responsável pela criação de um website corporativo para a empresa. Durante este estágio, implementei medidas básicas de segurança web, incluindo validação de inputs, proteção CSRF, e otimização SEO (Search Engine Optimization). Esta experiência inicial despertou o meu interesse pela importância da segurança no desenvolvimento web e estabeleceu as bases para o meu percurso na área de cibersegurança. Estágio realizado no âmbito da formação na Escola Profissional de Valongo.',
     en: 'First contact with a professional web development environment, responsible for creating a corporate website. During this internship, I implemented basic web security measures, including input validation, CSRF protection, and SEO optimization. This initial experience sparked my interest in the importance of security in web development and established the foundations for my path in cybersecurity. Internship completed as part of training at Escola Profissional de Valongo.'
   },
@@ -109,11 +116,11 @@ const translations = {
   // Events (section formerly titled "Academic Projects")
   'acad.title':      { pt: 'Eventos', en: 'Events' },
   'acad.0.date':     { pt: 'Outubro 2026', en: 'October 2026' },
-  'acad.0.title':    { pt: 'Organização de Evento Capture the Flag', en: 'Capture the Flag Event Organization' },
+  'acad.0.title':    { pt: 'Criador Voluntário de Desafios CTF', en: 'Volunteer CTF Challenge Developer' },
   'acad.0.company':  { pt: 'Instituto Superior de Tecnologias Avançadas do Porto', en: 'Instituto Superior de Tecnologias Avançadas do Porto' },
   'acad.0.desc': {
-    pt: 'Participei na organização de um evento de Capture the Flag (CTF) no ISTEC Porto, composto por um bootcamp de preparação, realizado a 22 de outubro, e pelo CTF, que decorreu dia 29 de outubro. Criei exercícios para o bootcamp e desafios para o CTF. O evento contou com mais de 20 equipas de 4 elementos cada e premiou os três primeiros classificados. Como fazia parte dos organizadores, recebi um troféu e um certificado. Esta experiência desenvolveu competências de organização de eventos, planeamento e criação de desafios de cibersegurança.',
-    en: 'I took part in organizing a Capture the Flag (CTF) event at ISTEC Porto, made up of a preparation bootcamp, held on 22 October, and the CTF, which took place on 29 October. I created exercises for the bootcamp and challenges for the CTF. The event brought together more than 20 teams of 4 members each and awarded the top three finishers. As I was part of the organizing team, I received a trophy and a certificate. This experience developed skills in event organization, planning and cybersecurity challenge design.'
+    pt: 'Integrei a equipa organizadora da 1.ª edição do CTF ISTEC Porto, uma competição de cibersegurança em formato Jeopardy, composta por um bootcamp de preparação, realizado a 22 de outubro, e pela competição, que decorreu dia 29 de outubro. Criei exercícios para o bootcamp e desafios para o CTF, que decorreu numa plataforma CTFd auto-hospedada. No dia da competição, 22 equipas de 2 a 4 elementos resolveram 43 desafios, num total de 8100 pontos. Foram premiadas as três primeiras equipas, além de um prémio "Rookie" para a melhor equipa de primeiro ano ou de cursos fora da área das TI. Como membro da organização, recebi um troféu e um certificado. Esta experiência desenvolveu competências de organização de eventos, planeamento, gestão de plataformas CTF e criação de desafios de cibersegurança.',
+    en: 'I was part of the organizing team of the 1st edition of the ISTEC Porto CTF, a Jeopardy-style cybersecurity competition made up of a preparation bootcamp, held on 22 October, and the competition itself, which took place on 29 October. I created exercises for the bootcamp and challenges for the CTF, which ran on a self-hosted CTFd platform. On competition day, 22 teams of 2 to 4 members solved 43 challenges, for a total of 8100 points. The top three teams were awarded, along with a "Rookie" prize for the best first-year team or team from courses outside the IT field. As a member of the organizing team, I received a trophy and a certificate. This experience developed skills in event organization, planning, CTF platform management and cybersecurity challenge design.'
   },
   'acad.1.date':     { pt: 'Julho 2026', en: 'July 2026' },
   'acad.1.title':    { pt: 'Bootcamp de Seleção Final do CSCPT 2026', en: 'CSCPT 2026 Final Selection Bootcamp' },
@@ -146,6 +153,7 @@ const translations = {
   'certs.title': { pt: 'Certificações e Qualificações', en: 'Certifications & Qualifications' },
   'certs.academic': { pt: 'Certificações Académicas', en: 'Academic Certifications' },
   'certs.professional': { pt: 'Certificações Profissionais', en: 'Professional Certifications' },
+  'certs.badges': { pt: 'Badges', en: 'Badges' },
   'certs.recognition': { pt: 'Certificações de Mérito', en: 'Merit Certifications' },
   'certs.participation': { pt: 'Certificações de Participação', en: 'Participation Certifications' },
   'certs.organization': { pt: 'Certificações de Organização', en: 'Organization Certifications' },
@@ -170,6 +178,10 @@ const translations = {
   'certs.prof5.status': { pt: 'F1NDX', en: 'F1NDX' },
   'certs.prof6.name': { pt: 'Investigações de Burlas com Criptomoedas: Seguindo o Rasto do Dinheiro', en: 'Crypto Scam Investigations: Tracing the Money Trail' },
   'certs.prof6.status': { pt: 'F1NDX', en: 'F1NDX' },
+
+  // Badges
+  'certs.badge1.name': { pt: 'OSINT Educational Series', en: 'OSINT Educational Series' },
+  'certs.badge1.status': { pt: 'Trace Labs', en: 'Trace Labs' },
 
   // Certifications - recognition
   'certs.recog1.name': { pt: 'Reconhecimento por Divulgação Responsável de Vulnerabilidades', en: 'Recognition for Responsible Vulnerability Disclosure' },
